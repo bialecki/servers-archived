@@ -161,7 +161,7 @@ server.setRequestHandler(CallToolRequestSchema, async (request) => {
     });
 
     const fileList = res.data.files
-      ?.map((file: any) => `${file.name} (${file.mimeType})`)
+      ?.map((file: any) => `${file.name} (${file.mimeType}) [id:${file.id}]`)
       .join("\n");
     return {
       content: [
